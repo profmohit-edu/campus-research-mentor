@@ -10,6 +10,11 @@ https://campus-research-mentor-89358699376.us-central1.run.app/
 
 The application converts a student or early-researcher profile into three distinct, feasible project directions. Each direction contains a problem statement, profile-fit explanation, minimum viable implementation, stretch goal, evaluation source, tools, risks, four-week starter plan, and final recommendation.
 
+## Deploy your own
+
+- Video tutorial: [Deploy a Python AI app on Cloud Run (Gemini + Secret Manager)](https://youtu.be/yy4cFAfLKaI) on TechMindd
+- Guide: [Deploy a Streamlit App on Google Cloud Run](https://mymindd.blogspot.com/2026/12/deploy-streamlit-app-on-google-cloud.html)
+
 ## Executed workflow
 
 1. The learner supplies programme level, semester, interests, skills, project type, compute availability, difficulty, timeline, relevance requirement, and notes.
